@@ -1,0 +1,310 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&display=swap");
+
+.nk-root {
+  --nk-ink: #111111;
+  --nk-on-ink: #ffffff;
+  --nk-canvas: #ffffff;
+  --nk-cloud: #f5f5f5;
+  --nk-hairline: #cacacb;
+  --nk-hairline-soft: #e5e5e5;
+  --nk-charcoal: #39393b;
+  --nk-mute: #707072;
+  --nk-stone: #9e9ea0;
+  --nk-success: #007d48;
+  --nk-sale: #d30005;
+  --nk-bg: #4f1a1bff;
+  --nk-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: "Helvetica Now Text", "Helvetica Neue", "Inter", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  background: var(--nk-canvas);
+  color: var(--nk-ink);
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.nk-root[data-nk-theme="dark"] {
+  --nk-ink: #ffffff;
+  --nk-on-ink: #111111;
+  --nk-canvas: #111111;
+  --nk-cloud: #1f1f21;
+  --nk-hairline: #39393b;
+  --nk-hairline-soft: #2a2a2c;
+  --nk-charcoal: #cacacb;
+  --nk-mute: #9e9ea0;
+  --nk-success: #1eaa52;
+}
+
+.nk-root *,
+.nk-root *::before,
+.nk-root *::after {
+  box-sizing: border-box;
+}
+
+.nk-root button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.nk-root a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Typography (weights 400 / 500 only) */
+.nk-display {
+  font-family: "Nike Futura ND", "Bebas Neue", Anton, Impact, "Helvetica Neue", sans-serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 500;
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.005em;
+}
+
+.nk-h-xl {
+  font-family: "Helvetica Now Display", "Helvetica Neue", "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.nk-h-lg {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.nk-h-md {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+.nk-body-strong {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.nk-caption {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.nk-caption-sm {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.nk-mute {
+  color: var(--nk-mute);
+}
+
+/* Layout */
+.nk-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+.nk-section {
+  padding-top: 48px;
+}
+
+.nk-section-last {
+  padding-bottom: 80px;
+}
+
+.nk-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Buttons: pill only */
+.nk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 32px;
+  border-radius: 30px;
+  border: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: transform 0.18s var(--nk-ease), opacity 0.18s ease, background-color 0.25s ease;
+}
+
+.nk-btn-primary {
+  background: var(--nk-ink);
+  color: var(--nk-on-ink) !important;
+}
+
+.nk-btn-secondary {
+  background: var(--nk-cloud);
+  color: var(--nk-ink);
+}
+
+.nk-btn-sm {
+  height: 40px;
+  padding: 0 20px;
+  font-size: 14px;
+}
+
+.nk-btn:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+.nk-btn .nk-arrow {
+  transition: transform 0.3s var(--nk-ease);
+}
+
+.nk-btn:hover .nk-arrow {
+  transform: translateX(4px);
+}
+
+.nk-btn-primary:hover {
+  background: var(--nk-charcoal);
+}
+
+.nk-btn-secondary:hover {
+  background: var(--nk-hairline-soft);
+}
+
+.nk-root :is(a, button, [role="button"]):focus-visible {
+  outline: 2px solid var(--nk-ink);
+  outline-offset: 2px;
+}
+
+.nk-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--nk-canvas);
+  border: 1px solid var(--nk-hairline);
+  border-radius: 30px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--nk-ink);
+}
+
+/* Campaign hero */
+.nk-campaign {
+  position: relative;
+  background: #111111;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+/* Flat tiles */
+.nk-tile {
+  background: var(--nk-cloud);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.3s ease;
+}
+
+.nk-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: var(--nk-canvas);
+  color: var(--nk-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nk-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.nk-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Motion */
+.nk-rise {
+  opacity: 0;
+  animation: nk-rise 0.9s var(--nk-ease) both;
+}
+
+.nk-d1 {
+  animation-delay: 0.15s;
+}
+
+.nk-d2 {
+  animation-delay: 0.3s;
+}
+
+@keyframes nk-rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Responsive */
+@media (max-width: 1023px) {
+  .nk-section {
+    padding-top: 32px;
+  }
+  .nk-container {
+    padding: 0 32px;
+  }
+}
+
+@media (max-width: 599px) {
+  .nk-section {
+    padding-top: 24px;
+  }
+  .nk-container {
+    padding: 0 16px;
+  }
+  .nk-campaign {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nk-root *,
+  .nk-root *::before,
+  .nk-root *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .nk-rise {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
